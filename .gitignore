@@ -1,13 +1,22 @@
-.git
-.venv
-venv
-__pycache__
-*.pyc
-.pytest_cache
-node_modules
-dist
-build
-.next
-.cache
+# Dependencies and builds
+node_modules/
+dist/
+build/
+.next/
+.cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Editors and operating system
+.vscode/
+.idea/
 .DS_Store
 Thumbs.db
+desktop.ini
