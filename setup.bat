@@ -1,6 +1,6 @@
 @echo off
-rem codeDrop_extention: double-click for the menu, or run: startup.bat run|clean
-rem "startup.bat clean /y" cleans without asking.
+rem codeDrop_extention: double-click for the menu, or run: setup.bat run|clean
+rem "setup.bat clean /y" cleans without asking.
 setlocal EnableExtensions
 cd /d "%~dp0" || exit /b 1
 title codeDrop_extention
